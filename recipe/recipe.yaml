@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.166.0"
+  version: "0.167.0"
   python_check_max: "3.15"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fastapi/fastapi-${{ version }}.tar.gz
-  sha256: 187beb3fa5a749e0644fe90fd4b4cd9f0569e67dc04901b04da9a941a19c2db7
+  sha256: 824ab1a0aaed21e2bfea98c9e4b77e673d5d75a26e7e2d61c599319b822cd432
   patches:
     # this ships a `bin/fastapi` which says to install `fastapi-cli`
     # but as this recipe already depends on `fastapi-cli`, it clobbers the working one
@@ -39,7 +39,7 @@ outputs:
         - opentelemetry-api >=1.44.0
         - pydantic >=2.9.0
         - starlette >=1.6.0
-        - typing_extensions >=4.8.0
+        - typing_extensions >=4.13.0
         - typing-inspection >=0.4.2
       run_constraints:
         # [project.optional-dependencies.standard]
