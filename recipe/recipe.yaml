@@ -55,6 +55,9 @@ outputs:
         - pydantic-settings >=2.0.0
         - python-multipart >=0.0.18
         - uvicorn-standard >=0.12.0
+        # bad versions that break pip check downstream
+        ## https://github.com/conda-forge/hyperframe-feedstock/pull/11
+        - hyperframe !=6.2.0 *_0
     tests:
       - package_contents:
           strict: true
