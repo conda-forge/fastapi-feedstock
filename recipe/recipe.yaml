@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.170.2"
+  version: "0.170.4"
   python_check_max: "3.15"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fastapi/fastapi-${{ version }}.tar.gz
-  sha256: fc899877963fd03556655e6cd7b470f232911b9d156c00c4cfed686858d58efa
+  sha256: 76f7a726ad6cfebdf7bee17c546533c9af961db5b24beef91238f221bfdfe5ee
   patches:
     # this ships a `bin/fastapi` which says to install `fastapi-cli`
     # but as this recipe already depends on `fastapi-cli`, it clobbers the working one
